@@ -1,4 +1,4 @@
-
+ 
 # 🌦️ India's Weather & Air Quality Intelligence: A Data-Driven Environmental Analysis
 
 End-to-end data analytics project using Python (Google Colab) and Power BI to understand the India's Weather Air Quality and Pollution Levels and Rainfall Distribution Among various seasons.
@@ -347,4 +347,5 @@ Overall, this project demonstrates how data analytics tools such as Python, Pand
 
 # 👩‍💻 Author
 Hemavathi U | Aspiring Data Analyst
-•	🐙 GitHub: [madhupriyasmp-del](https://github.com/madhupriyasmp-del/E-commerce-Customer-Churn-Analysis)
+
+•	🐙 GitHub: [[hemaUdhai]](url) (https://github.com/hemaUdhai/India-Weather-Air-Quality-Analysis)
